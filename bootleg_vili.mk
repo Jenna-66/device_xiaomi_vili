@@ -11,14 +11,14 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from vili device
 $(call inherit-product, device/xiaomi/vili/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common bootleggers stuff.
+$(call inherit-product, vendor/bootleggers/config/common_full_phone.mk)
 
 PRODUCT_BRAND := Xiaomi
 PRODUCT_DEVICE := vili
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_MODEL := 2107113SG
-PRODUCT_NAME := lineage_vili
+PRODUCT_NAME := bootleg_vili
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
@@ -34,7 +34,7 @@ TARGET_INCLUDES_DOLBY := true
 TARGET_INCLUDES_SWDOLBY := true
 TARGET_INCLUDES_Custom_Thermal := true
 TARGET_INCLUDES_HIGH_TOUCH_POLLING := true
-TARGET_INCLUDES_Lineage_Health := true
+TARGET_INCLUDES_LINEAGE_Health := true
 TARGET_INCLUDES_Torch_Light_Control := true
 TARGET_INCLUDES_Webcam := true
 
